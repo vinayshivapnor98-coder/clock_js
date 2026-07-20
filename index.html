@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            width: 400px;
+            height: 60px;
+            border: 2px solid blue;
+            margin : auto;
+            border-radius: 8px;;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            background-color: beige;
+            box-shadow: 2px 3px black;
+            
+        }
+        #time{
+            text-align: center;
+            /* padding: px 3px; */
+            font-size: 40px;
+            font-family: 'Times New Roman', Times, serif;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="clock">
+        <p id = "time"></p>
+    </div>
+    <script>
+        let curtime = ()=>{
+            let data = new Date().toLocaleTimeString();
+            document.getElementById("time").innerText= data;
+        }
+        let time = setInterval(curtime, 1000);
+    </script>
+</body>
+</html>
